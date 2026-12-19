@@ -1,5 +1,5 @@
 
-import { ArrowUpRight, FileText } from "lucide-react";
+import { ArrowUpRight, Download, FileText } from "lucide-react";
 
 export default function Resume() {
   return (
@@ -31,7 +31,7 @@ export default function Resume() {
             </h3>
 
             <p className="mt-2 text-sm text-neutral-500">
-              Aspiring Generative AI Engineer
+              Aspiring AI/ML Engineer & Data Analyst
             </p>
 
             <div className="my-6 space-y-3 border-t border-white/10 pt-6 text-sm text-neutral-400">
@@ -40,18 +40,28 @@ export default function Resume() {
               <p>Location: Nagpur, Maharashtra, India</p>
             </div>
 
-            <p className="text-sm text-neutral-500">
-              Resume PDF will be available here soon.
+            <p className="text-sm text-neutral-400">
+              My resume is available to download below.
             </p>
 
-            <a
-              href="https://www.linkedin.com/in/anshuman-gudhewar-38a88b382/"
-              target="_blank"
-              rel="noreferrer"
-              className="mt-5 inline-flex items-center gap-2 border border-white/30 px-5 py-3 text-sm transition hover:bg-white hover:text-black"
-            >
-              View Professional Profile <ArrowUpRight size={16} />
-            </a>
+            <div className="mt-5 flex flex-wrap gap-3">
+              <a
+                href="/Resume.pdf"
+                download="Anshuman-Gudhewar-Resume.pdf"
+                className="inline-flex items-center gap-2 bg-white px-5 py-3 text-sm font-medium text-black transition hover:bg-neutral-200"
+              >
+                Download Resume <Download size={16} />
+              </a>
+
+              <a
+                href="https://www.linkedin.com/in/anshuman-gudhewar-38a88b382/"
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 border border-white/30 px-5 py-3 text-sm transition hover:bg-white hover:text-black"
+              >
+                LinkedIn <ArrowUpRight size={16} />
+              </a>
+            </div>
           </div>
         </div>
       </div>
