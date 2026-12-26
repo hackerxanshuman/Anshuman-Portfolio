@@ -101,6 +101,7 @@ const projects = [
       "Built a machine learning classification project to explore customer churn prediction. Used data preprocessing, model evaluation, and an interactive Streamlit interface to present predictions.",
     technologies: ["Python", "Pandas", "Scikit-learn", "XGBoost", "Streamlit"],
     link: "https://github.com/hackerxanshuman/telco-customer-churn",
+    demo: "https://telco-customer-churngit-kr58qn4merafbpv2h55qut.streamlit.app",
     image: "/projects/telco-churn.png",
   },
   {
@@ -387,6 +388,7 @@ export function Skills() {
 // PROJECTS
 
 
+
 export function Projects() {
   const visuals = [
     {
@@ -546,20 +548,35 @@ export function Projects() {
                     ))}
                   </div>
 
-                  <div className="mt-8 flex items-center justify-between border-t border-white/10 pt-6">
+                  {/* PROJECT LINKS */}
+                  <div className="mt-8 flex flex-wrap items-center justify-between gap-3 border-t border-white/10 pt-6">
                     <span className="text-xs tracking-widest text-neutral-600">
                       {project.number} / 04
                     </span>
 
-                    <a
-                      href={project.link}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="flex items-center gap-2 rounded-md border border-violet-400/20 bg-violet-500/[0.05] px-4 py-3 text-sm text-white transition-all duration-300 hover:border-violet-400/50 hover:bg-violet-500/10"
-                    >
-                      View Repository
-                      <ArrowUpRight size={17} />
-                    </a>
+                    <div className="flex flex-wrap gap-3">
+                      <a
+                        href={project.link}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="flex items-center gap-2 rounded-md border border-violet-400/20 bg-violet-500/[0.05] px-4 py-3 text-sm text-white transition-all duration-300 hover:border-violet-400/50 hover:bg-violet-500/10"
+                      >
+                        View Repository
+                        <ArrowUpRight size={17} />
+                      </a>
+
+                      {"demo" in project && project.demo && (
+                        <a
+                          href={project.demo}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="flex items-center gap-2 rounded-md border border-emerald-400/20 bg-emerald-500/[0.05] px-4 py-3 text-sm text-white transition-all duration-300 hover:border-emerald-400/50 hover:bg-emerald-500/10"
+                        >
+                          Live Demo
+                          <ArrowUpRight size={17} />
+                        </a>
+                      )}
+                    </div>
                   </div>
                 </div>
               </motion.article>
@@ -570,7 +587,6 @@ export function Projects() {
     </section>
   );
 }
-
 
 // LEARNING JOURNEY
 
